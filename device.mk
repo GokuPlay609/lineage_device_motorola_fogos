@@ -25,7 +25,7 @@ PRODUCT_AAPT_CONFIG := normal
 PRODUCT_AAPT_PREF_CONFIG := 420dpi
 PRODUCT_AAPT_PREBUILT_DPI := xxxhdpi xxhdpi xhdpi hdpi
 
-PRODUCT_SHIPPING_API_LEVEL := 30
+PRODUCT_SHIPPING_API_LEVEL := 31
 
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += \
@@ -267,8 +267,8 @@ PRODUCT_PACKAGES += \
     android.hardware.keymaster@4.1.vendor
 
 # LiveDisplay
-#PRODUCT_PACKAGES += \
-#    vendor.lineage.livedisplay@2.1-service.motorola_holi
+PRODUCT_PACKAGES += \
+    vendor.lineage.livedisplay@2.1-service.motorola_holi
 
 # Media
 PRODUCT_COPY_FILES += \
